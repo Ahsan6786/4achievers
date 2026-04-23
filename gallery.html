@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Gallery Variations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Custom utility to hide scrollbars for Variation 3 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        /* Fade animation for Variation 2 */
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes  fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans pb-20">
+
+    <section class="max-w-7xl mx-auto px-4 py-16">
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold text-slate-900">1. Masonry Flow</h2>
+            <p class="text-slate-500">Fluid layout that accommodates varying image heights gracefully.</p>
+        </div>
+
+        <div class="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
+            
+            <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/101/400/600" alt="Gallery Image 1" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-black/0 transition-colors group-hover:bg-black/20"></div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/102/400/400" alt="Gallery Image 2" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+
+             <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/103/400/500" alt="Gallery Image 3" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+
+             <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/104/400/300" alt="Gallery Image 4" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+
+             <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/106/400/600" alt="Gallery Image 5" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+
+             <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/108/400/400" alt="Gallery Image 6" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+            
+             <div class="group relative overflow-hidden rounded-xl break-inside-avoid cursor-pointer">
+                <img src="https://picsum.photos/id/110/400/500" alt="Gallery Image 7" loading="lazy" 
+                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-110">
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="max-w-6xl mx-auto px-4 py-16 bg-white rounded-3xl shadow-sm my-12">
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold text-slate-900">2. Spotlight Showcase</h2>
+            <p class="text-slate-500">Click thumbnails to view the detailed shot.</p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6">
+            <div class="lg:w-3/4 h-[400px] md:h-[500px] bg-slate-100 rounded-2xl overflow-hidden relative shadow-lg">
+                <img id="main-stage-image" src="https://picsum.photos/id/237/1200/800" alt="Main Stage" class="w-full h-full object-cover fade-in">
+                <div class="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/70 to-transparent w-full">
+                    <h3 id="main-stage-title" class="text-white text-xl font-bold">Autumn Dog</h3>
+                </div>
+            </div>
+
+            <div class="lg:w-1/4 flex lg:flex-col gap-4 overflow-x-auto lg:overflow-y-auto p-1">
+                <button onclick="changeImage(this, 'https://picsum.photos/id/237/1200/800', 'Autumn Dog')" 
+                    class="thumbnail-btn ring-2 ring-blue-600 rounded-xl overflow-hidden h-24 flex-shrink-0 relative transition-all hover:opacity-90 active-thumb">
+                    <img src="https://picsum.photos/id/237/200/200" alt="Thumb" class="w-full h-full object-cover">
+                </button>
+                <button onclick="changeImage(this, 'https://picsum.photos/id/238/1200/800', 'Cityscape')" 
+                    class="thumbnail-btn rounded-xl overflow-hidden h-24 flex-shrink-0 relative transition-all hover:opacity-90 opacity-60 hover:opacity-100">
+                    <img src="https://picsum.photos/id/238/200/200" alt="Thumb" class="w-full h-full object-cover">
+                </button>
+                <button onclick="changeImage(this, 'https://picsum.photos/id/239/1200/800', 'Dandelion')" 
+                    class="thumbnail-btn rounded-xl overflow-hidden h-24 flex-shrink-0 relative transition-all hover:opacity-90 opacity-60 hover:opacity-100">
+                    <img src="https://picsum.photos/id/239/200/200" alt="Thumb" class="w-full h-full object-cover">
+                </button>
+                <button onclick="changeImage(this, 'https://picsum.photos/id/240/1200/800', 'Architecture')" 
+                    class="thumbnail-btn rounded-xl overflow-hidden h-24 flex-shrink-0 relative transition-all hover:opacity-90 opacity-60 hover:opacity-100">
+                    <img src="https://picsum.photos/id/240/200/200" alt="Thumb" class="w-full h-full object-cover">
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 mb-6">
+            <h2 class="text-2xl font-bold">3. Horizontal Snap Scroller</h2>
+            <p class="text-slate-400 text-sm">Swipe or scroll horizontally. Best on mobile.</p>
+        </div>
+
+        <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 px-4 md:px-8 pb-8 no-scrollbar">
+            
+            <div class="snap-center flex-shrink-0 relative group w-[80%] md:w-[400px] rounded-2xl overflow-hidden transition-transform hover:-translate-y-2 duration-300">
+                <div class="aspect-video bg-slate-800">
+                    <img src="https://picsum.photos/id/318/800/450" alt="Scroll Image" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-6 flex flex-col justify-end">
+                    <h3 class="font-bold text-lg">Night Sky</h3>
+                    <p class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity delay-100">View collection <i class="fas fa-arrow-right ml-1"></i></p>
+                </div>
+            </div>
+
+             <div class="snap-center flex-shrink-0 relative group w-[80%] md:w-[400px] rounded-2xl overflow-hidden transition-transform hover:-translate-y-2 duration-300">
+                <div class="aspect-video bg-slate-800">
+                    <img src="https://picsum.photos/id/325/800/450" alt="Scroll Image" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-6 flex flex-col justify-end">
+                    <h3 class="font-bold text-lg">Deep Forest</h3>
+                     <p class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity delay-100">View collection <i class="fas fa-arrow-right ml-1"></i></p>
+                </div>
+            </div>
+
+             <div class="snap-center flex-shrink-0 relative group w-[80%] md:w-[400px] rounded-2xl overflow-hidden transition-transform hover:-translate-y-2 duration-300">
+                <div class="aspect-video bg-slate-800">
+                    <img src="https://picsum.photos/id/338/800/450" alt="Scroll Image" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-6 flex flex-col justify-end">
+                    <h3 class="font-bold text-lg">Mountain Range</h3>
+                     <p class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity delay-100">View collection <i class="fas fa-arrow-right ml-1"></i></p>
+                </div>
+            </div>
+
+             <div class="snap-center flex-shrink-0 relative group w-[80%] md:w-[400px] rounded-2xl overflow-hidden transition-transform hover:-translate-y-2 duration-300">
+                <div class="aspect-video bg-slate-800">
+                    <img src="https://picsum.photos/id/349/800/450" alt="Scroll Image" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-6 flex flex-col justify-end">
+                    <h3 class="font-bold text-lg">Urban Life</h3>
+                     <p class="text-slate-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity delay-100">View collection <i class="fas fa-arrow-right ml-1"></i></p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-4 py-16">
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold text-slate-900">4. Mosaic Hover Reveal</h2>
+            <p class="text-slate-500">Hover over the tiles to reveal details.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
+            <div class="group relative aspect-square overflow-hidden bg-slate-200 cursor-pointer">
+                <img src="https://picsum.photos/id/40/500/500" alt="Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 group-hover:brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-blue/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <h4 class="text-white font-bold text-lg">Project Alpha</h4>
+                        <p class="text-blue-100 text-sm">Branding design</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative aspect-square overflow-hidden bg-slate-200 cursor-pointer">
+                <img src="https://picsum.photos/id/42/500/500" alt="Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 group-hover:brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-purple-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <h4 class="text-white font-bold text-lg">Project Beta</h4>
+                        <p class="text-purple-100 text-sm">UI/UX Design</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative md:col-span-2 aspect-video md:aspect-auto overflow-hidden bg-slate-200 cursor-pointer">
+                <img src="https://picsum.photos/id/48/800/500" alt="Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 group-hover:brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-emerald-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <h4 class="text-white font-bold text-2xl">Featured Work Gamma</h4>
+                        <p class="text-emerald-100">Photography series</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative aspect-square overflow-hidden bg-slate-200 cursor-pointer">
+                <img src="https://picsum.photos/id/56/500/500" alt="Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 group-hover:brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-orange-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <h4 class="text-white font-bold text-lg">Project Delta</h4>
+                        <p class="text-orange-100 text-sm">Illustration</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="group relative aspect-square overflow-hidden bg-slate-200 cursor-pointer">
+                <img src="https://picsum.photos/id/60/500/500" alt="Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 group-hover:brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-rose-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <h4 class="text-white font-bold text-lg">Project Epsilon</h4>
+                        <p class="text-rose-100 text-sm">Print Media</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-4 py-16 mb-20">
+        <div class="mb-12 text-center">
+            <h2 class="text-3xl font-bold text-slate-900">5. Asymmetric Editorial</h2>
+            <p class="text-slate-500">A curated, magazine-style layout pattern.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 grid-flow-dense">
+            
+            <div class="md:col-span-8 md:row-span-2 relative group rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
+                <img src="https://picsum.photos/id/112/800/800" alt="Editorial" loading="lazy" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 left-0 p-8 bg-white/90 backdrop-blur-md m-6 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-slate-900">The Creative Process</h3>
+                    <p class="text-slate-600 mt-2">Exploring the chaotic beauty of design.</p>
+                </div>
+            </div>
+
+            <div class="md:col-span-4 md:row-span-2 relative group rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 mt-8 md:mt-0">
+                 <img src="https://picsum.photos/id/116/400/800" alt="Editorial" loading="lazy" class="w-full h-full object-cover">
+                  <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+            </div>
+
+            <div class="md:col-span-6 relative group rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-64">
+                 <img src="https://picsum.photos/id/122/600/400" alt="Editorial" loading="lazy" class="w-full h-full object-cover">
+                 <div class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-full font-bold text-sm">Minimalism</div>
+            </div>
+
+            <div class="md:col-span-6 relative group rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-64">
+                 <img src="https://picsum.photos/id/128/600/400" alt="Editorial" loading="lazy" class="w-full h-full object-cover">
+                 <div class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-full font-bold text-sm">Abstract Form</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <script>
+        function changeImage(button, newSrc, newTitle) {
+            const mainImage = document.getElementById('main-stage-image');
+            const mainTitle = document.getElementById('main-stage-title');
+            const allThumbs = document.querySelectorAll('.thumbnail-btn');
+
+            // 1. Trigger fade out animation by removing the class temporarily
+            mainImage.classList.remove('fade-in');
+            // Force a reflow (browser repaint) to restart animation
+            void mainImage.offsetWidth; 
+            
+            // 2. Update content
+            mainImage.src = newSrc;
+            mainTitle.textContent = newTitle;
+
+            // 3. Re-add fade in animation
+            mainImage.classList.add('fade-in');
+
+            // 4. Update active state styling on thumbnails
+            allThumbs.forEach(thumb => {
+                thumb.classList.remove('ring-2', 'ring-blue-600', 'opacity-100', 'active-thumb');
+                thumb.classList.add('opacity-60');
+            });
+
+            button.classList.remove('opacity-60');
+            button.classList.add('ring-2', 'ring-blue-600', 'opacity-100', 'active-thumb');
+        }
+    </script>
+</body>
+</html>

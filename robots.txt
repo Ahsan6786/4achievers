@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /storage/
+Allow: /storage/*.jpg
+Allow: /storage/*.jpeg
+Allow: /storage/*.png
+Allow: /storage/*.webp
+Allow: /storage/*.svg
+Allow: /storage/*.css
+Allow: /storage/*.js
+Allow: /build/
+Allow: /build/assets/
+Allow: /assets/

@@ -1,0 +1,23 @@
+/* Card Hover & Transition */
+.placement-card {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: 1px solid transparent;
+}
+
+.placement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.1);
+    border-color: #e2e8f0;
+    /* Slate-200 */
+}
+
+/* Avatar Ring on Hover */
+.placement-card:hover .student-avatar {
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+    /* Blue ring */
+}
+
+/* LinkedIn Icon Color */
+.linkedin-icon {
+    color: #0a66c2;
+}
