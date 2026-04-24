@@ -1,0 +1,288 @@
+    <section
+    class="relative w-full h-auto lg:h-[auto] min-h-screen lg:min-h-[600px] bg-gradient-to-br from-blue-50 via-white to-indigo-100 flex flex-col font-sans overflow-x-hidden lg:overflow-hidden text-slate-800">
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-blue-200/20 rounded-full blur-[80px]">
+        </div>
+        <div class="absolute bottom-[-10%] left-[-5%] w-[500px] h-[500px] bg-indigo-300/20 rounded-full blur-[100px]">
+        </div>
+    </div>
+
+
+    <div
+        class="flex-1 flex flex-col lg:flex-row items-center justify-center px-4 sm:px-8 py-6 lg:py-0 w-full z-10 overflow-y-auto lg:overflow-visible">
+        <div
+            class="w-full max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center h-auto lg:h-full pb-10 lg:pb-0">
+
+            <div class="lg:col-span-7 flex flex-col justify-center space-y-5 lg:space-y-6 order-1">
+
+                <!-- <div class="flex flex-wrap items-center gap-2 text-[10px] lg:text-[11px] font-bold tracking-tight mb-2">
+
+                    <a href="https://4achievers.com"
+                        class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-50 text-slate-500 border border-slate-200 hover:bg-white hover:text-blue-600 hover:border-blue-300 hover:shadow-sm transition-all cursor-pointer group">
+                        <i class="fas fa-home text-[10px] group-hover:scale-110 transition-transform"></i>
+                        <span>Home</span>
+                    </a>
+
+                    <i class="fas fa-chevron-right text-[8px] text-slate-300"></i>
+
+                    <a href="https://4achievers.com/cloud-computing"
+                        class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-50 text-slate-500 border border-slate-200 hover:bg-white hover:text-blue-600 hover:border-blue-300 hover:shadow-sm transition-all cursor-pointer">
+                        <span>Cloud Computing</span>
+                    </a>
+
+                    <i class="fas fa-chevron-right text-[8px] text-slate-300"></i>
+
+                    <div
+                        class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-blue-700 text-white border border-blue-500 shadow-md shadow-blue-100 animate-in fade-in slide-in-from-left-2 duration-500">
+                        <div class="w-1.5 h-1.5 rounded-full bg-blue-200 animate-pulse"></div>
+                        <span>AWS Solution Architect AssociateTraining in Noida</span>
+                    </div>
+                </div> -->
+
+                <!-- Highest Package Badge -->
+                <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-yellow-400 via-amber-400 to-yellow-500 text-yellow-900 shadow-xl shadow-yellow-500/20 border border-yellow-300 transform hover:scale-105 transition-all mb-2 self-start ring-4 ring-yellow-500/10">
+                    <i class="fas fa-trophy text-lg animate-bounce"></i>
+                    <span class="font-extrabold text-sm tracking-wide">Highest Package: ₹21 LPA</span>
+                </div>
+
+                <div id="dyn-h1"></div>
+
+                <div id="dyn-desc"></div>
+
+                <div class="flex flex-col space-y-2 mt-2 w-full">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Accredited By &
+                        Rated</span>
+
+                    <div class="partner-grid">
+
+                        <div class="partner-badge-full hover:border-blue-400 group">
+                            <div class="flex flex-col leading-none">
+                                <span class="text-slate-900 font-extrabold text-xs">NASSCOM</span>
+                                <span class="text-[8px] text-slate-500 uppercase">Member</span>
+                            </div>
+                            <i
+                                class="fas fa-check-circle text-blue-600/50 group-hover:text-blue-600 text-sm transition"></i>
+                        </div>
+
+                        <div class="partner-badge-full hover:border-orange-400 group">
+                            <div class="flex flex-col leading-none">
+                                <span class="text-slate-900 font-extrabold text-xs">EXIN</span>
+                                <span class="text-[8px] text-slate-500 uppercase">Certified</span>
+                            </div>
+                            <i
+                                class="fas fa-shield-alt text-orange-500/50 group-hover:text-orange-500 text-sm transition"></i>
+                        </div>
+
+                        <div class="partner-badge-full hover:border-teal-400 group">
+                            <div class="flex flex-col leading-none">
+                                <span class="text-slate-900 font-extrabold text-xs">IBAC</span>
+                                <span class="text-[8px] text-slate-500 uppercase">Accredited</span>
+                            </div>
+                            <i class="fas fa-award text-teal-600/50 group-hover:text-teal-600 text-sm transition"></i>
+                        </div>
+
+                        <div class="partner-badge-full hover:border-yellow-400 group">
+                            <div class="flex flex-col leading-none">
+                                <span class="text-slate-900 font-extrabold text-xs">4.9/5</span>
+                                <span class="text-[8px] text-slate-500 uppercase">1.2k Votes</span>
+                            </div>
+                            <div class="flex text-yellow-500 text-[9px]">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-6 w-full font-sans">
+
+                    <!-- Primary Action -->
+                    <button type="button" onclick="openLeadForm('Book Free Demo')"
+                        class="btn-modern bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-4 rounded-full font-extrabold text-xs md:text-sm uppercase flex items-center justify-center gap-3 w-full border border-blue-500/30 group">
+                        <i class="fas fa-laptop-code text-lg group-hover:scale-110 transition-transform"></i>
+                        <span class="tracking-wider">Book Free Demo</span>
+                    </button>
+
+                    <!-- Secondary Action -->
+                    <button type="button" onclick="openLeadForm('Download Course Syllabus')"
+                        class="btn-modern bg-white text-slate-700 hover:text-blue-600 py-4 rounded-full font-bold text-xs md:text-sm uppercase flex items-center justify-center gap-3 w-full shadow-lg border border-slate-200 hover:border-blue-200 group">
+                        <div class="bg-blue-50 text-blue-600 p-1.5 rounded-full group-hover:rotate-12 transition-transform">
+                            <i class="fas fa-file-download"></i>
+                        </div>
+                        <span class="tracking-wider">Download Syllabus</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div
+                class="lg:col-span-5 w-full flex flex-col items-center justify-center order-2 mt-4 lg:mt-0 pb-6 lg:pb-0 space-y-4">
+                <div class="flex flex-col gap-6 w-full font-sans">
+
+                    <div
+                        class="w-full bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-slate-100 relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-emerald-400 via-blue-500 to-purple-600">
+                        </div>
+
+                        <div class="bg-slate-50 p-4 text-center border-b border-slate-100">
+                            <h3 class="text-base font-extrabold text-slate-800 flex items-center justify-center gap-2">
+                                <i class="fas fa-chart-line text-blue-600"></i> Current Job Market
+                            </h3>
+                            <p class="text-[10px] text-slate-500 font-medium mt-1">Live stats from top hiring partners
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-3 divide-x divide-slate-100 py-4">
+                            <div
+                                class="flex flex-col items-center justify-center text-center px-1 group/stat hover:-translate-y-1 transition-transform duration-300">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mb-2 shadow-sm shadow-emerald-200 relative">
+                                    <span class="absolute top-0 right-0 flex h-2.5 w-2.5">
+                                        <span
+                                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                        <span
+                                            class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500 border-2 border-white"></span>
+                                    </span>
+                                    <i class="fas fa-briefcase text-sm"></i>
+                                </div>
+                                <span class="text-sm font-extrabold text-slate-800">12.5k+</span>
+                                <span class="text-[9px] text-slate-500 font-bold uppercase tracking-wide">Open
+                                    Jobs</span>
+                            </div>
+
+                            <div
+                                class="flex flex-col items-center justify-center text-center px-1 group/stat hover:-translate-y-1 transition-transform duration-300">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center mb-2 shadow-sm shadow-blue-200">
+                                    <i class="fas fa-hand-holding-dollar text-sm"></i>
+                                </div>
+                                <span class="text-sm font-extrabold text-slate-800">8.5 LPA</span>
+                                <span class="text-[9px] text-slate-500 font-bold uppercase tracking-wide">Avg
+                                    Package</span>
+                            </div>
+
+                            <div
+                                class="flex flex-col items-center justify-center text-center px-1 group/stat hover:-translate-y-1 transition-transform duration-300">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center mb-2 shadow-sm shadow-purple-200">
+                                    <i class="fas fa-user-graduate text-sm"></i>
+                                </div>
+                                <span class="text-sm font-extrabold text-slate-800">2,100+</span>
+                                <span class="text-[9px] text-slate-500 font-bold uppercase tracking-wide">Placed</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="w-full bg-white rounded-2xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] overflow-hidden flex flex-col relative border border-slate-100">
+
+                        <div
+                            class="bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 p-5 text-center relative overflow-hidden">
+                            <div class="absolute top-0 right-0 -mr-4 -mt-4 w-20 h-20 rounded-full bg-white/10 blur-xl">
+                            </div>
+                            <div
+                                class="absolute bottom-0 left-0 -ml-4 -mb-4 w-16 h-16 rounded-full bg-blue-500/20 blur-xl">
+                            </div>
+
+                            <h3 class="relative text-lg font-bold text-white z-10">Fast-Track Your Career</h3>
+                            <div class="relative z-10 flex items-center justify-center gap-1.5 mt-1.5">
+                                <div class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></div>
+                                <p class="text-blue-100 text-[10px] font-medium tracking-wide">Limited Counselling Slots
+                                    Available</p>
+                            </div>
+                        </div>
+
+                        <form id="consultForm" class="p-5 space-y-4">
+
+                            <!-- Full Name -->
+                            <div class="relative group">
+                                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                    <i class="fas fa-user text-slate-400 text-xs"></i>
+                                </div>
+                                <input type="text" name="first_name" required placeholder="Full Name"
+                                    class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-3 pl-9 text-xs font-medium">
+                            </div>
+                            <p class="text-red-500 text-xs mt-1 hidden" data-error="first_name"></p>
+
+                            <!-- Email -->
+                            <div class="relative group">
+                                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                    <i class="fas fa-envelope text-slate-400 text-xs"></i>
+                                </div>
+                                <input type="email" name="email" required placeholder="Email Address"
+                                    class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-3 pl-9 text-xs font-medium">
+                            </div>
+                            <p class="text-red-500 text-xs mt-1 hidden" data-error="email"></p>
+
+                            <!-- Phone -->
+                            <div class="flex relative group">
+                                <div
+                                    class="bg-slate-100 border border-r-0 border-slate-200 rounded-l-lg px-2 flex items-center justify-center w-[60px]">
+                                    <img src="https://flagcdn.com/w20/in.png" class="w-4 mr-1 rounded-sm">
+                                    <span class="text-[10px] font-bold text-slate-600">+91</span>
+                                    <input type="hidden" name="country_code" value="+91">
+                                </div>
+                                <input type="tel" name="phone" required placeholder="98765 43210"
+                                    class="flex-1 bg-slate-50 border border-slate-200 rounded-r-lg px-3 py-3 text-xs font-medium">
+                            </div>
+                            <p class="text-red-500 text-xs mt-1 hidden" data-error="phone"></p>
+
+                            <!-- Hidden fields -->
+                            <input type="hidden" name="source" value="Free Career Roadmap">
+                            <input type="hidden" name="page_url" value="https://4achievers.com/aws-solution-architect-associate-training-in-noida">
+
+                            <!-- Submit -->
+                            <button type="submit"
+                                class="group w-full bg-gradient-to-r from-orange-600 to-red-600 text-white font-bold py-3.5 rounded-lg text-xs uppercase flex items-center justify-center gap-2">
+                                <span>Claim Free Career Roadmap</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+
+                            <div class="flex items-center justify-center gap-2 text-[9px] text-slate-400">
+                                <i class="fas fa-lock text-[8px]"></i>
+                                <span>Your details are 100% secure</span>
+                            </div>
+                        </form>
+                        <div id="consultFormSuccessState1"
+                            class="hidden w-full flex-col items-center justify-center text-center p-6 md:p-10">
+
+                            <div
+                                class="w-20 h-20 flex items-center justify-center rounded-full bg-green-100 mb-6 shadow-sm">
+                                <i class="fas fa-check text-green-600 text-4xl leading-none"></i>
+                            </div>
+
+                            <h3 class="text-xl md:text-2xl font-bold text-green-800 mb-2">
+                                Inquiry Submitted Successfully
+                            </h3>
+
+                            <p
+                                class="text-slate-500 text-sm md:text-base mt-2 max-w-xs md:max-w-md mx-auto leading-relaxed">
+                                Our team will contact you shortly.<br class="hidden md:block">
+                                Please keep your phone and email active.
+                            </p>
+
+                            <div class="flex items-center justify-center gap-6 mt-8 text-green-600/80 text-xl">
+                                <div class="flex flex-col items-center gap-1">
+                                    <i class="fas fa-envelope"></i>
+                                    <span class="text-[10px] uppercase font-bold tracking-wider opacity-70">Email</span>
+                                </div>
+                                <div class="w-px h-8 bg-green-200"></div>
+                                <div class="flex flex-col items-center gap-1">
+                                    <i class="fas fa-phone"></i>
+                                    <span class="text-[10px] uppercase font-bold tracking-wider opacity-70">Phone</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

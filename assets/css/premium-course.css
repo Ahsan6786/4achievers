@@ -1,0 +1,133 @@
+/* --------------------------------------------------------
+   PREMIUM THIN & MODERN COURSE UI OVERRIDES
+-------------------------------------------------------- */
+
+/* 1. Base Typography - Thinner, airier feel */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: 0.015em;
+    color: #334155;
+}
+
+p, span, div {
+    line-height: 1.7;
+}
+
+/* 2. Hero Section Refinement */
+/* Target the first bg-slate-50 which is usually the hero */
+section.bg-slate-50 {
+    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.06), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.04), transparent 40%),
+                linear-gradient(180deg, #f8fafc 0%, #ffffff 100%) !important;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+    position: relative;
+}
+
+/* 3. Typography Upgrades */
+h1, h2, h3, h4 {
+    font-weight: 900 !important;
+    letter-spacing: -0.04em !important;
+}
+
+/* Premium text gradient for the main hero heading */
+h1.text-slate-900, h2.text-slate-900 {
+    background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* 4. Bento / Glassmorphism Cards */
+/* Any standard white card */
+.bg-white.rounded-2xl {
+    background: rgba(255, 255, 255, 0.65) !important;
+    backdrop-filter: blur(24px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(150%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.04), 
+                inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.bg-white.rounded-2xl:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08), 
+                inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* Modules / Syllabus cards */
+.bg-white.rounded-xl.border {
+    background: #ffffff !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.01) !important;
+    border-radius: 20px !important;
+    transition: all 0.3s ease !important;
+}
+.bg-white.rounded-xl.border:hover {
+    border-color: rgba(59, 130, 246, 0.3) !important;
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.08) !important;
+}
+
+/* 5. Buttons - Pill shape, modern shadows */
+button, a.btn, a[class*="bg-gradient-to-r"] {
+    border-radius: 99px !important; /* Full pill shape */
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Add premium glow to existing gradient buttons */
+[class*="from-orange-"][class*="to-red-"] {
+    box-shadow: 0 8px 20px -6px rgba(234, 88, 12, 0.5) !important;
+}
+[class*="from-orange-"][class*="to-red-"]:hover {
+    box-shadow: 0 12px 25px -6px rgba(234, 88, 12, 0.7) !important;
+    transform: translateY(-2px) scale(1.02);
+}
+
+[class*="from-blue-"][class*="to-indigo-"] {
+    box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.5) !important;
+}
+[class*="from-blue-"][class*="to-indigo-"]:hover {
+    box-shadow: 0 12px 25px -6px rgba(37, 99, 235, 0.7) !important;
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* 6. Form Inputs */
+input, select, textarea {
+    border-radius: 12px !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #f8fafc !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    background: #ffffff !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1) !important;
+    outline: none !important;
+}
+
+/* 7. Image/Media Elements */
+img.rounded-2xl {
+    border-radius: 24px !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 8. Floating specific items */
+.shadow-\[0_20px_60px_-15px_rgba\(0\,0\,0\,0\.1\)\] {
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.08), 0 15px 25px -10px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* 9. Badges / Chips */
+.bg-blue-100, .bg-emerald-100, .bg-purple-100 {
+    border-radius: 99px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.05em !important;
+}
+
